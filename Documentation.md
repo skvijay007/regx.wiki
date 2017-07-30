@@ -10,6 +10,7 @@ Start using regx methods and properties just by regx. <Method name> and it would
 <h2>Regx.Text</h2>
 <h3>- function in regx<h3>
 <p>You can supply optional <b>args</b> that are prebound to the function.</p>
+<b>regx.text({check:val,include:['+','*'],exclude:'%',case:'ignore',whitespace:false}); regx.text(val);</b>
 <hr>
 <h2>Usage</h2>
 <p>Regx.Text (object | literal value)</p>
