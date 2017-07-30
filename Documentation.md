@@ -251,6 +251,75 @@ Start using regx methods and properties just by regx. <Method name> and it would
 	</tbody>
 </table>
 <hr>
+<h2>Regx.Mac</h2>
+<h3>- function in regx<h3>
+<p>You can supply optional <b>args</b> that are prebound to the function.</p>
+<b>regx.mac({check:val,delimiter:[]}); regx.mac(value)</b>
+<hr>
+<h2>Usage</h2>
+<p>Regx.Mac (object | value)</p>
+<h2>Arguments</h2>
+<table>
+	<thead>
+	<tr>
+		<th>Param</th>
+		<th>Type</th>
+		<th>Details</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>
+			value
+		</td>
+		<td>
+			number
+		</td>
+		<td>
+			A value to check whether it is valid MAC address
+		</td>
+	</tr>
+	<tr>
+		<td>
+			object
+		</td>
+		<td>
+			object
+		</td>
+		<td>
+			Properties to provide customized regular expression validation
+		</td>
+	</tr>	
+	<tr>
+		<td colspan="3">
+			<b>Properties in Object</b>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			check
+		</td>
+		<td>
+			string
+		</td>
+		<td>
+			MAC address to validate
+		</td>		
+	</tr>
+	<tr>
+		<td>
+			delimiter
+		</td>
+		<td>
+			delimiter type,octect separator symbol type
+		</td>
+		<td>
+			to consider the delimiter type
+		</td>		
+	</tr>	
+	</tbody>
+</table>
+<hr>
 Regular expression methods and implementations
 
 * regx.text({check:val,include:['+','*'],exclude:'%',case:'ignore',whitespace:false}); regx.text(val);
