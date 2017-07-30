@@ -194,8 +194,8 @@ Start using regx methods and properties just by regx. <Method name> and it would
 			object having "length" and "optional" as property
 		</td>
 		<td>
-			length : length of the decimals to be considered<br/>
-			optional : true or false
+			<b>length :</b> length of the decimals to be considered<br/>
+			<b>optional :</b> true or false
 		</td>		
 	</tr>	
 	<tr>
@@ -207,8 +207,8 @@ Start using regx methods and properties just by regx. <Method name> and it would
 		</td>
 		<td>
 			consider currency symbol in the value or not
-			show : true or false<br/>
-			optional : true or false
+			<b>show :</b> true or false<br/>
+			<b>optional :</b> true or false
 		</td>		
 	</tr>		
 	<tr>
@@ -220,8 +220,8 @@ Start using regx methods and properties just by regx. <Method name> and it would
 		</td>
 		<td>
 			consider currency type symbol in the value or not
-			show : true or false<br/>
-			optional : true or false
+			<b>show :</b> true or false<br/>
+			<b>optional :</b> true or false
 		</td>		
 	</tr>	
 	<tr>
@@ -233,8 +233,8 @@ Start using regx methods and properties just by regx. <Method name> and it would
 		</td>
 		<td>
 			consider brackets in the value or not
-			show : true or false<br/>
-			optional : true or false
+			<b>show :</b> true or false<br/>
+			<b>optional :</b> true or false
 		</td>		
 	</tr>	
 	<tr>
@@ -383,17 +383,17 @@ Start using regx methods and properties just by regx. <Method name> and it would
 			Optional Object having properties "has", "include", "exclude", "domain" and "tld"
 		</td>
 		<td>
-			has : Array of values which can be considered for email address e.g has:["vijay","kumar","something"]<br/>
-			include : Object having "elements" and "optional" properties<br/>
-			include.elements : Array of characters/symbols need to considered in email e.g. elements:['$','&']<br/>
-			include.optional : true of false<br/>
-			exclude : Object having "elements" and "optional" properties<br/>
-			exclude.elements : Array of characters/symbols should not be considered in email e.g. elements:['$','&']<br/>
-			exclude.optional : true of false<br/>	
-			domain : Object having "name" property<br/>
-			domain.name : Domain name should be considered in email e.g. domain:{name:'gmail'}<br/>
-			tld : Top level domain need to be considered<br/>
-			tld.type : Array of tld e.g. tld:{type:['com','co']}
+			<b>has :</b> Array of values which can be considered for email address e.g has:["vijay","kumar","something"]<br/>
+			<b>include :</b> Object having "elements" and "optional" properties<br/>
+			<b>include.elements :</b> Array of characters/symbols need to considered in email e.g. elements:['$','&']<br/>
+			<b>include.optional :</b> true of false<br/>
+			<b>exclude :</b> Object having "elements" and "optional" properties<br/>
+			<b>exclude.elements :</b> Array of characters/symbols should not be considered in email e.g. elements:['$','&']<br/>
+			<b>exclude.optional :</b> true of false<br/>	
+			<b>domain :</b> Object having "name" property<br/>
+			<b>domain.name :</b> Domain name should be considered in email e.g. domain:{name:'gmail'}<br/>
+			<b>tld :</b> Top level domain need to be considered<br/>
+			<b>tld.type :</b> Array of tld e.g. tld:{type:['com','co']}
 		</td>		
 	</tr>	
 	</tbody>
