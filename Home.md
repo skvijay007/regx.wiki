@@ -1,4 +1,112 @@
 # Regx Library to ease regular expression implementation
+Regular Expression custom methods can be used to pass multiple values in array object or a literal if it is only one value
+# Simple to implement:
+
+Just <script src="regx.js"></script> is enough.<br/>
+Start using regx methods and properties just by regx. <Method name> and it would return Boolean value based on the Regular Expression test method.
+
+<h1>Regx methods and properties:</h1>
+
+<h2>Regx.Text</h2>
+<h3>- function in regx<h3>
+<p>You can supply optional <b>args</b> that are prebound to the function.</p>
+<hr>
+<h2>Usage</h2>
+<p>Regx.Text (object | literal value)</p>
+<h2>Arguments</h2>
+<table>
+	<thead>
+	<tr>
+		<th>Param</th>
+		<th>Type</th>
+		<th>Details</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>
+			literal value
+		</td>
+		<td>
+			string
+		</td>
+		<td>
+			A value to check whether it is text
+		</td>
+	</tr>
+	<tr>
+		<td>
+			object
+		</td>
+		<td>
+			object
+		</td>
+		<td>
+			Properties to provide customized regular expression validation
+		</td>
+	</tr>	
+	<tr>
+		<td colspan="3">
+			<b>Properties in Object</b>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			check
+		</td>
+		<td>
+			string
+		</td>
+		<td>
+			Value to validate
+		</td>		
+	</tr>
+	<tr>
+		<td>
+			include
+		</td>
+		<td>
+			optional string or Array e.g : ['+','*'] or '+-*'
+		</td>
+		<td>
+			set of characters,symbols,digits need to be considered while validating
+		</td>		
+	</tr>
+	<tr>
+		<td>
+			exclude
+		</td>
+		<td>
+			optional string or Array e.g : ['+','*'] or '+-*'
+		</td>
+		<td>
+			set of characters,symbols,digits should not be considered while validating
+		</td>		
+	</tr>	
+	<tr>
+		<td>
+			case
+		</td>
+		<td>
+			lower or upper or ignore
+		</td>
+		<td>
+			case type to be considered while validating
+		</td>		
+	</tr>	
+	<tr>
+		<td>
+			whitespace
+		</td>
+		<td>
+			true or false
+		</td>
+		<td>
+			include or exclude whitespace while validating
+		</td>		
+	</tr>		
+	</tbody>
+</table>
 
 Regular expression methods and implementations
 
@@ -8,4 +116,4 @@ Regular expression methods and implementations
 * regx.email({check:val,identifier:{has:[],include:{elements:[],optional:true},exclude:{elements:[],optional:true}},domain:{name:'gmail'},tld:{type:['com','co']}}); regx.email(value)
 * regx.replace({check:'',having:{custom:''}});
 
-## Regular Expression custom methods can be used to pass multiple values in array object or a literal if it is only one value
+
