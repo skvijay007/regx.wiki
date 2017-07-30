@@ -206,7 +206,7 @@ Start using regx methods and properties just by regx. <Method name> and it would
 			object having "show" and "optional" as property
 		</td>
 		<td>
-			consider currency symbol in the value or not
+			consider currency symbol in the value or not<br/>
 			<b>show :</b> true or false<br/>
 			<b>optional :</b> true or false
 		</td>		
@@ -219,7 +219,7 @@ Start using regx methods and properties just by regx. <Method name> and it would
 			object having "sign" and "optional" as property
 		</td>
 		<td>
-			consider currency type symbol in the value or not
+			consider currency type symbol in the value or not<br/>
 			<b>show :</b> true or false<br/>
 			<b>optional :</b> true or false
 		</td>		
@@ -232,7 +232,7 @@ Start using regx methods and properties just by regx. <Method name> and it would
 			object having "show" and "optional" as property
 		</td>
 		<td>
-			consider brackets in the value or not
+			consider brackets in the value or not<br/>
 			<b>show :</b> true or false<br/>
 			<b>optional :</b> true or false
 		</td>		
